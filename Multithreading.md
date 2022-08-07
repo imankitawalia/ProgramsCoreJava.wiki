@@ -1,19 +1,27 @@
 # Synchronized 
 
-* It allows only one thread at a time to work on a section of code thus allowing us to protect (variables) data from being corrupted by simultaneous modifications form different threads.
+
+* It is a modifier used for methods and block only.
+* It allows only one thread at a time to work on a section of code thus allowing us to protect (variables) data from being corrupted by simultaneous modifications form different threads. Example : we have a variable 'a' and we want thread 1 to modify it so thread 2 will never know about changes done by thread 1 without synchronized keyword.
+* The process by which we achieve data consistency is called **synchronization**.
 * Synchronized variables are illegal and will give compilation error.
 * Synchronized can't be used with constructor and give syntax error.
+
+* 
+
 * If a static method has Synchronized keyword then intrinsic lock is acquired on the class and not the object lock.
 
 * Thread.sleep() inside the Synchronized method does not release the lock however wait() release the lock.
 
 * If we want to execute 2 different methods of the same class using different threads then we can use **Synchronized block**
 
-      * We will not use Synchronized methods as every class has only one intrinsic/monitor block. That means if one thread is working in the Synchronized method then another thread can't work over it until the intrinsic lock.
+* We will not use Synchronized methods as every class has only one intrinsic/monitor block. That means if one thread is working in the Synchronized method then another thread can't work over it until the intrinsic lock.
 
-     * If we want to run two different process which does not work on same class members then we xan use Synchronized block.
+*  If we want to run two different process which does not work on same class members then we can use Synchronized block.
 
 
+
+* 
 
 
 ***
